@@ -333,10 +333,10 @@
         <p class="text-[9px] leading-relaxed text-slate-500">Catatan: ini mixer stereo untuk keseluruhan lagu, bukan mixer multitrack. EQ, gain, pan, dan compressor memproses audio yang sama; tidak memisahkan vokal atau instrumen.</p>
       </section>
 
-      <!-- 1. All 8 Visual Spectrum Modes -->
+      <!-- Original 8 + 10 requested visual spectrum modes -->
       <div class="space-y-2.5">
         <div class="flex items-center justify-between">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">1. Mode Visual Spektrum (8 Mode)</h2>
+          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">1. Mode Visual Spektrum (18 Mode)</h2>
           <span class="text-[11px] font-mono text-cyan-300">Full Suite</span>
         </div>
         <div class="grid grid-cols-2 gap-2">
@@ -380,39 +380,22 @@
             <div class="font-bold">8. Cosmic Tunnel</div>
             <div class="text-[11px] text-slate-400 mt-0.5">Cincin kedalaman 3D</div>
           </button>          
-          <button type="button" data-vismode="wave" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">9. Live Waveform</div><div class="text-[11px] text-slate-400 mt-0.5">Gelombang audio real-time</div>
-          </button>          
-          <button type="button" data-vismode="circle" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">10. Circular Equalizer</div><div class="text-[11px] text-slate-400 mt-0.5">Equalizer melingkar 360°</div>
-          </button>          
-          <button type="button" data-vismode="waterfall" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">11. Spectrum Waterfall</div><div class="text-[11px] text-slate-400 mt-0.5">Jejak frekuensi bergulir</div>
-          </button>          
-          <button type="button" data-vismode="pulse" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">12. Bass Pulse Rings</div><div class="text-[11px] text-slate-400 mt-0.5">Cincin mengikuti bass</div>
-          </button>          
-          <button type="button" data-vismode="mountain" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">13. Neon Mountain</div><div class="text-[11px] text-slate-400 mt-0.5">Spektrum area berlapis</div>
-          </button>          
-          <button type="button" data-vismode="scope" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">14. Oscilloscope</div><div class="text-[11px] text-slate-400 mt-0.5">Sinyal audio seperti osiloskop</div>
-          </button>          
-          <button type="button" data-vismode="hologram" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">15. 3D Hologram Grid</div><div class="text-[11px] text-slate-400 mt-0.5">Kisi perspektif bereaksi frekuensi</div>
-          </button>          
-          <button type="button" data-vismode="laser" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">16. Laser Spectrum</div><div class="text-[11px] text-slate-400 mt-0.5">Sinar laser frekuensi</div>
-          </button>          
-          <button type="button" data-vismode="plasma" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">17. Plasma Waves</div><div class="text-[11px] text-slate-400 mt-0.5">Pita plasma berlapis</div>
-          </button>          
-          <button type="button" data-vismode="nebula" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
-            <div class="font-bold">18. Nebula Particles</div><div class="text-[11px] text-slate-400 mt-0.5">Awan partikel kosmik</div>
-          </button>
+          <button type="button" data-vismode="neonpulse" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">9. Spectrum Neon Pulse</div><div class="text-[11px] text-slate-400 mt-0.5">Bar neon mengikuti energi musik</div></button>
+          <button type="button" data-vismode="galaxy" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">10. Spectrum Galaxy</div><div class="text-[11px] text-slate-400 mt-0.5">Partikel bintang dan spektrum kosmik</div></button>
+          <button type="button" data-vismode="wavefx" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">11. Spectrum Wave</div><div class="text-[11px] text-slate-400 mt-0.5">Gelombang cahaya dinamis</div></button>
+          <button type="button" data-vismode="circlefx" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">12. Spectrum Circle</div><div class="text-[11px] text-slate-400 mt-0.5">Equalizer radial 360 derajat</div></button>
+          <button type="button" data-vismode="fire" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">13. Spectrum Fire</div><div class="text-[11px] text-slate-400 mt-0.5">Api yang bereaksi pada bass</div></button>
+          <button type="button" data-vismode="ice" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">14. Spectrum Ice</div><div class="text-[11px] text-slate-400 mt-0.5">Kristal es bercahaya</div></button>
+          <button type="button" data-vismode="matrix" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">15. Spectrum Matrix</div><div class="text-[11px] text-slate-400 mt-0.5">Hujan partikel digital hijau</div></button>
+          <button type="button" data-vismode="rgb" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">16. Spectrum RGB Glow</div><div class="text-[11px] text-slate-400 mt-0.5">Balok equalizer RGB dinamis</div></button>
+          <button type="button" data-vismode="ocean" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">17. Spectrum Ocean</div><div class="text-[11px] text-slate-400 mt-0.5">Gelombang air dan percikan</div></button>
+          <button type="button" data-vismode="dragon" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition"><div class="font-bold">18. Spectrum Dragon</div><div class="text-[11px] text-slate-400 mt-0.5">Naga energi dan spektrum merah</div></button>
         </div>
       </div>
 
+      <div class="space-y-2.5 pt-3 border-t border-white/10"><h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">Ukuran &amp; Intensitas Visual</h2>
+        <div><div class="flex justify-between text-[11px]"><label for="visualSizeSlider">Ukuran efek</label><output id="visualSizeLabel">1.00x</output></div><input id="visualSizeSlider" type="range" min="0.5" max="1.8" step="0.05" value="1" class="studio-slider mt-2 w-full"/></div>
+        <div><div class="flex justify-between text-[11px]"><label for="visualIntensitySlider">Intensitas cahaya</label><output id="visualIntensityLabel">1.00x</output></div><input id="visualIntensitySlider" type="range" min="0.3" max="2" step="0.05" value="1" class="studio-slider mt-2 w-full"/></div></div>
       <!-- 2. Color Themes & Sensitivity -->
       <div class="space-y-3 pt-3 border-t border-white/10">
         <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400">2. Tema Warna &amp; Sensitivitas</h2>
@@ -751,6 +734,8 @@
         themeKey: 'neonLegend',
         ratioKey: '16:9',
         sensitivity: 1.2,
+        visualSize: 1,
+        visualIntensity: 1,
 
         bgImage: null,
         bgUrl: null,
@@ -1576,48 +1561,17 @@
 
 
       // --- 10 additional spectrum renderers (modes 9-18) ---
-      function renderLiveWave(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,cy=h*.52,n=state.bars.length;
-        ctx.save(); ctx.lineWidth=Math.max(2,w*.0025); ctx.shadowBlur=14;
-        for(let layer=0;layer<3;layer++){ctx.beginPath();for(let i=0;i<n;i++){const x=i/(n-1)*w;const y=cy+Math.sin(i*.12+nowSec*(2+layer*.4))*h*.035+(state.bars[i]-.25)*h*(.34-layer*.07);if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=layer%2?pal.bBright:pal.aBright;ctx.shadowColor=layer%2?pal.b:pal.a;ctx.stroke();}ctx.restore();
-      }
-      function renderCircularEq(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,m=Math.min(w,h),cx=w/2,cy=h/2,n=state.bars.length,r=m*.19;
-        ctx.save();ctx.lineCap='round';for(let i=0;i<n;i++){const a=i/n*Math.PI*2-nowSec*.12,v=state.bars[i],r1=r+v*m*.2;ctx.strokeStyle=i<n/2?pal.aBright:pal.bBright;ctx.lineWidth=Math.max(3,m*.006);ctx.beginPath();ctx.arc(cx,cy,r1,a,a+.035+v*.055);ctx.stroke();}ctx.restore();
-      }
-      function renderWaterfall(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length,rows=28,step=w/n;
-        ctx.save();for(let y=0;y<rows;y++){const depth=y/rows;for(let i=0;i<n;i++){const v=state.bars[(i+Math.floor(nowSec*4+y*1.7))%n],x=i*step,yy=h*.22+depth*h*.55-v*h*.12;ctx.globalAlpha=(1-depth)*(.25+v*.75);ctx.fillStyle=i<n/2?pal.aBright:pal.bBright;ctx.fillRect(x,yy,Math.max(1,step-1),Math.max(2,h*.009+v*h*.025));}}ctx.restore();
-      }
-      function renderBassPulse(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,m=Math.min(w,h),cx=w/2,cy=h/2;
-        ctx.save();for(let i=0;i<12;i++){const r=m*(.07+i*.035)+state.bassLevel*m*(.04+i*.006)+Math.sin(nowSec*2+i*.6)*5;ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle=i%2?pal.aBright:pal.bBright;ctx.globalAlpha=.25+i/18;ctx.lineWidth=2+i*.35;ctx.shadowColor=i%2?pal.a:pal.b;ctx.shadowBlur=12;ctx.stroke();}ctx.restore();
-      }
-      function renderNeonMountain(pal) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length;
-        ctx.save();for(let layer=0;layer<3;layer++){ctx.beginPath();ctx.moveTo(0,h*.82);for(let i=0;i<n;i++){const x=i/(n-1)*w,y=h*(.72-layer*.09)-state.bars[i]*h*(.42-layer*.06);ctx.lineTo(x,y);}ctx.lineTo(w,h*.82);ctx.closePath();ctx.fillStyle=layer%2?pal.b:pal.a;ctx.globalAlpha=.16;ctx.fill();ctx.globalAlpha=.9;ctx.strokeStyle=layer%2?pal.bBright:pal.aBright;ctx.lineWidth=2;ctx.stroke();}ctx.restore();
-      }
-      function renderOscilloscope(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,cy=h/2,n=state.bars.length;
-        ctx.save();ctx.strokeStyle=pal.aBright;ctx.shadowColor=pal.a;ctx.shadowBlur=14;ctx.lineWidth=3;ctx.beginPath();for(let x=0;x<w;x++){const i=Math.floor(x/w*n),v=state.bars[i],y=cy+Math.sin(x*.025+nowSec*5)*h*(.08+v*.25);if(!x)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();ctx.strokeStyle=pal.bBright;ctx.globalAlpha=.5;ctx.beginPath();for(let x=0;x<w;x++){const i=Math.floor(x/w*n),v=state.bars[i],y=cy+Math.sin(x*.04-nowSec*3)*h*(.04+v*.12);if(!x)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();ctx.restore();
-      }
-      function renderHologram(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length,base=h*.72;
-        ctx.save();for(let row=0;row<13;row++){ctx.beginPath();for(let i=0;i<n;i++){const x=w*.08+i/(n-1)*w*.84,y=base-row*h*.035-state.bars[i]*h*.22+Math.sin(i*.14+nowSec+row*.3)*h*.012;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=row%2?pal.aBright:pal.bBright;ctx.globalAlpha=1-row*.055;ctx.lineWidth=1.5;ctx.stroke();}ctx.restore();
-      }
-      function renderLaser(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length,cy=h*.52;
-        ctx.save();ctx.lineCap='round';for(let i=0;i<n;i++){const x=w*.08+i/(n-1)*w*.84,v=state.bars[i],spread=v*h*.3;ctx.strokeStyle=i%2?pal.aBright:pal.bBright;ctx.shadowColor=i%2?pal.a:pal.b;ctx.shadowBlur=15;ctx.lineWidth=Math.max(1.5,2+v*4);ctx.beginPath();ctx.moveTo(x,cy-spread);ctx.lineTo(x,cy+spread);ctx.stroke();}ctx.restore();
-      }
-      function renderPlasma(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length;
-        ctx.save();ctx.lineWidth=3;ctx.shadowBlur=18;for(let layer=0;layer<5;layer++){ctx.beginPath();for(let i=0;i<=n;i++){const v=state.bars[i%n],x=i/n*w,y=h*.5+Math.sin(i*.09+nowSec*2+layer)*h*.09+(v-.3)*h*.25;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=layer%2?pal.aBright:pal.bBright;ctx.shadowColor=layer%2?pal.a:pal.b;ctx.globalAlpha=.72-layer*.1;ctx.stroke();}ctx.restore();
-      }
-      function renderNebula(pal, nowSec) {
-        const w=canvas.width,h=canvas.height,n=state.bars.length;
-        ctx.save();for(let i=0;i<180;i++){const k=i%n,v=state.bars[k],a=i*2.399+nowSec*(.12+v*.35),r=(.06+(i%17)/20)*Math.min(w,h)*(.65+v*.4),x=w/2+Math.cos(a)*r,y=h/2+Math.sin(a)*r*.62;ctx.globalAlpha=.18+v*.75;ctx.fillStyle=i%2?pal.aBright:pal.bBright;ctx.beginPath();ctx.arc(x,y,1.5+v*5,0,Math.PI*2);ctx.fill();}ctx.restore();
-      }
-
+      function renderNeonPulse(pal,t){drawBarsStyle(t,'neon');}
+      function drawBarsStyle(t,style){const w=canvas.width,h=canvas.height,n=state.bars.length,base=h*.82,step=w/n,intensity=state.visualIntensity||1,size=state.visualSize||1;ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const v=state.bars[i],bh=(.025+v*.5)*h*size,x=i*step+step*.12;let color;if(style==='fire')color='#ff4b12';else if(style==='ice')color='#58dfff';else if(style==='rgb')color='hsl('+((i/n*300+t*35)%360)+',100%,58%)';else color='hsl('+(190+i/n*135)+',100%,60%)';ctx.fillStyle=color;ctx.shadowColor=color;ctx.shadowBlur=14*intensity;ctx.fillRect(x,base-bh,step*.76,bh);if(style==='ice'){ctx.strokeStyle='#d8fbff';ctx.strokeRect(x,base-bh,step*.76,bh);}}ctx.restore();}
+      function renderGalaxy(pal,t){const w=canvas.width,h=canvas.height,cx=w/2,cy=h/2,m=Math.min(w,h),n=state.bars.length;ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<150;i++){const a=i*2.4+t*.13,r=(.08+(i%29)/29*.46)*m*(.8+state.bassLevel*.5),x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r*.55;ctx.globalAlpha=.25;ctx.fillStyle=i%2?'#35cfff':'#e13dff';ctx.shadowBlur=10;ctx.beginPath();ctx.arc(x,y,1.5+(i%3),0,Math.PI*2);ctx.fill();}for(let i=0;i<n;i++){const a=i/n*Math.PI*2-t*.08,r=m*.2,len=state.bars[i]*m*.2;ctx.strokeStyle=i<n/2?'#27dfff':'#f02cff';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);ctx.lineTo(cx+Math.cos(a)*(r+len),cy+Math.sin(a)*(r+len));ctx.stroke();}ctx.restore();}
+      function renderWaveFX(pal,t){const w=canvas.width,h=canvas.height,n=state.bars.length;ctx.save();ctx.globalCompositeOperation='lighter';for(let l=0;l<4;l++){ctx.beginPath();for(let i=0;i<n;i++){const x=i/(n-1)*w,y=h*.53+Math.sin(i*.15+t*(2+l*.3))*h*.07+(state.bars[i]-.2)*h*.25;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=l%2?'#ee38ff':'#19dfff';ctx.lineWidth=2+l;ctx.shadowBlur=16;ctx.shadowColor=ctx.strokeStyle;ctx.stroke();}ctx.restore();}
+      function renderCircleFX(pal,t){const w=canvas.width,h=canvas.height,m=Math.min(w,h),cx=w/2,cy=h/2,n=state.bars.length;ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const a=i/n*Math.PI*2+t*.08,r=m*.2,len=state.bars[i]*m*.2;ctx.strokeStyle=i<n/3?'#ffe12e':i<n*2/3?'#f32bdb':'#28dfff';ctx.lineWidth=5;ctx.shadowBlur=14;ctx.shadowColor=ctx.strokeStyle;ctx.beginPath();ctx.moveTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);ctx.lineTo(cx+Math.cos(a)*(r+len),cy+Math.sin(a)*(r+len));ctx.stroke();}ctx.restore();}
+      function renderFire(pal,t){drawBarsStyle(t,'fire');const w=canvas.width,h=canvas.height;ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<60;i++){const x=(i*97+t*35)%w,y=h*.82-((i*53+t*90)%(h*.45)),r=1+(i%4);ctx.fillStyle='#ff8a18';ctx.globalAlpha=.35;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}ctx.restore();}
+      function renderIce(pal,t){drawBarsStyle(t,'ice');}
+      function renderMatrix(pal,t){const w=canvas.width,h=canvas.height,n=state.bars.length,step=w/n;ctx.save();ctx.font=Math.max(10,h*.018)+'px monospace';ctx.fillStyle='#32ff62';ctx.shadowColor='#00ff45';ctx.shadowBlur=9;for(let i=0;i<n;i++){const len=2+Math.floor(state.bars[i]*15),x=i*step+step/2,head=(t*(40+state.bars[i]*180)+i*37)%(h+len*18);for(let j=0;j<len;j++){const y=head-j*h*.027;if(y>0&&y<h){ctx.globalAlpha=(1-j/len)*.8;ctx.fillText((i+j)%2?'1':'0',x,y);}}}ctx.restore();}
+      function renderRGB(pal,t){drawBarsStyle(t,'rgb');}
+      function renderOcean(pal,t){const w=canvas.width,h=canvas.height,n=state.bars.length;ctx.save();ctx.globalCompositeOperation='lighter';for(let l=0;l<3;l++){ctx.beginPath();for(let i=0;i<=n;i++){const x=i/n*w,v=state.bars[Math.min(n-1,i)],y=h*.72+Math.sin(i*.14+t*(1.2+l*.3))*h*.04-v*h*.2;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.lineTo(w,h);ctx.lineTo(0,h);ctx.closePath();ctx.fillStyle=l?'rgba(0,190,255,.12)':'rgba(0,100,255,.25)';ctx.fill();ctx.strokeStyle=l?'#13bfff':'#70efff';ctx.lineWidth=2;ctx.shadowBlur=14;ctx.shadowColor=ctx.strokeStyle;ctx.stroke();}ctx.restore();}
+      function renderDragon(pal,t){const w=canvas.width,h=canvas.height,n=state.bars.length,cx=w*.52,cy=h*.45;ctx.save();ctx.globalCompositeOperation='lighter';ctx.strokeStyle='#ff321d';ctx.shadowColor='#ff1a08';ctx.shadowBlur=20*(state.visualIntensity||1);ctx.lineWidth=Math.max(3,w*.003);ctx.beginPath();for(let i=0;i<=n;i++){const x=w*.08+i/n*w*.84,v=state.bars[Math.min(n-1,i)],y=cy+Math.sin(i*.19+t*1.5)*h*.08+(v-.25)*h*.28;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();const r=Math.min(w,h)*(.075+state.bassLevel*.025),hx=cx,hy=cy-h*.12;ctx.beginPath();ctx.arc(hx,hy,r,Math.PI*.1,Math.PI*1.9);ctx.lineTo(hx+r*1.6,hy-r*.2);ctx.lineTo(hx+r*1.1,hy+r*.35);ctx.stroke();for(let k=0;k<5;k++){const a=t*1.3+k*1.25;ctx.beginPath();ctx.moveTo(hx+Math.cos(a)*r*.7,hy+Math.sin(a)*r*.7);ctx.lineTo(hx+Math.cos(a)*r*1.7,hy+Math.sin(a)*r*1.7);ctx.stroke();}ctx.restore();}
       function renderFrame(nowMs) {
         const dt = Math.min(0.05, (nowMs - state.lastMs) / 1000);
         state.lastMs = nowMs;
@@ -1697,16 +1651,16 @@
           case 'dna': renderDualDna(pal, nowSec); break;
           case 'vortex': renderGalaxyVortex(pal, nowSec); break;
           case 'tunnel': renderCosmicTunnel(pal, nowSec); break;
-          case 'wave': renderLiveWave(pal, nowSec); break;
-          case 'circle': renderCircularEq(pal, nowSec); break;
-          case 'waterfall': renderWaterfall(pal, nowSec); break;
-          case 'pulse': renderBassPulse(pal, nowSec); break;
-          case 'mountain': renderNeonMountain(pal); break;
-          case 'scope': renderOscilloscope(pal, nowSec); break;
-          case 'hologram': renderHologram(pal, nowSec); break;
-          case 'laser': renderLaser(pal, nowSec); break;
-          case 'plasma': renderPlasma(pal, nowSec); break;
-          case 'nebula': renderNebula(pal, nowSec); break;
+          case 'neonpulse': renderNeonPulse(pal, nowSec); break;
+          case 'galaxy': renderGalaxy(pal, nowSec); break;
+          case 'wavefx': renderWaveFX(pal, nowSec); break;
+          case 'circlefx': renderCircleFX(pal, nowSec); break;
+          case 'fire': renderFire(pal, nowSec); break;
+          case 'ice': renderIce(pal, nowSec); break;
+          case 'matrix': renderMatrix(pal, nowSec); break;
+          case 'rgb': renderRGB(pal, nowSec); break;
+          case 'ocean': renderOcean(pal, nowSec); break;
+          case 'dragon': renderDragon(pal, nowSec); break;
           case 'led':
           default: renderRetroLedMatrix(pal); break;
         }
@@ -2036,6 +1990,10 @@
       ratioBtns.forEach((b) => b.addEventListener('click', () => applyRatio(b.dataset.ratio)));
       timerStyleBtns.forEach((b) => b.addEventListener('click', () => applyTimerStyle(b.dataset.timerstyle)));
 
+      const visualSizeSlider = document.getElementById('visualSizeSlider');
+      const visualIntensitySlider = document.getElementById('visualIntensitySlider');
+      visualSizeSlider.addEventListener('input',()=>{state.visualSize=Number(visualSizeSlider.value);document.getElementById('visualSizeLabel').textContent=state.visualSize.toFixed(2)+'x';});
+      visualIntensitySlider.addEventListener('input',()=>{state.visualIntensity=Number(visualIntensitySlider.value);document.getElementById('visualIntensityLabel').textContent=state.visualIntensity.toFixed(2)+'x';});
       sensSlider.addEventListener('input', () => {
         state.sensitivity = parseFloat(sensSlider.value);
         sensLabel.textContent = `${state.sensitivity.toFixed(2)}x`;
