@@ -142,11 +142,11 @@
               Universal Spectrum Studio Pro
             </h1>
             <span class="hidden sm:inline-flex px-2 py-0.5 rounded-md text-[10px] font-mono font-bold uppercase tracking-wider bg-fuchsia-500/15 text-fuchsia-200 border border-fuchsia-400/30">
-              8 Modes • Neon Pro
+              18 Modes • Neon Pro
             </span>
           </div>
           <p class="text-xs text-slate-400 truncate">
-            8 Mode Spektrum Audio, Timer Real-Time 00:00, Latar Kustom &amp; Manajer File Rekaman
+            18 Mode Spektrum Audio, Timer Real-Time 00:00, Latar Kustom &amp; Manajer File Rekaman
           </p>
         </div>
       </div>
@@ -379,6 +379,36 @@
                   class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
             <div class="font-bold">8. Cosmic Tunnel</div>
             <div class="text-[11px] text-slate-400 mt-0.5">Cincin kedalaman 3D</div>
+          </button>          
+          <button type="button" data-vismode="wave" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">9. Live Waveform</div><div class="text-[11px] text-slate-400 mt-0.5">Gelombang audio real-time</div>
+          </button>          
+          <button type="button" data-vismode="circle" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">10. Circular Equalizer</div><div class="text-[11px] text-slate-400 mt-0.5">Equalizer melingkar 360°</div>
+          </button>          
+          <button type="button" data-vismode="waterfall" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">11. Spectrum Waterfall</div><div class="text-[11px] text-slate-400 mt-0.5">Jejak frekuensi bergulir</div>
+          </button>          
+          <button type="button" data-vismode="pulse" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">12. Bass Pulse Rings</div><div class="text-[11px] text-slate-400 mt-0.5">Cincin mengikuti bass</div>
+          </button>          
+          <button type="button" data-vismode="mountain" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">13. Neon Mountain</div><div class="text-[11px] text-slate-400 mt-0.5">Spektrum area berlapis</div>
+          </button>          
+          <button type="button" data-vismode="scope" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">14. Oscilloscope</div><div class="text-[11px] text-slate-400 mt-0.5">Sinyal audio seperti osiloskop</div>
+          </button>          
+          <button type="button" data-vismode="hologram" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">15. 3D Hologram Grid</div><div class="text-[11px] text-slate-400 mt-0.5">Kisi perspektif bereaksi frekuensi</div>
+          </button>          
+          <button type="button" data-vismode="laser" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">16. Laser Spectrum</div><div class="text-[11px] text-slate-400 mt-0.5">Sinar laser frekuensi</div>
+          </button>          
+          <button type="button" data-vismode="plasma" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">17. Plasma Waves</div><div class="text-[11px] text-slate-400 mt-0.5">Pita plasma berlapis</div>
+          </button>          
+          <button type="button" data-vismode="nebula" class="vismode-btn px-3 py-2.5 rounded-2xl text-xs font-medium bg-white/5 border border-white/10 text-slate-300 hover:bg-white/10 text-left transition">
+            <div class="font-bold">18. Nebula Particles</div><div class="text-[11px] text-slate-400 mt-0.5">Awan partikel kosmik</div>
           </button>
         </div>
       </div>
@@ -1544,6 +1574,50 @@
         ctx.restore();
       }
 
+
+      // --- 10 additional spectrum renderers (modes 9-18) ---
+      function renderLiveWave(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,cy=h*.52,n=state.bars.length;
+        ctx.save(); ctx.lineWidth=Math.max(2,w*.0025); ctx.shadowBlur=14;
+        for(let layer=0;layer<3;layer++){ctx.beginPath();for(let i=0;i<n;i++){const x=i/(n-1)*w;const y=cy+Math.sin(i*.12+nowSec*(2+layer*.4))*h*.035+(state.bars[i]-.25)*h*(.34-layer*.07);if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=layer%2?pal.bBright:pal.aBright;ctx.shadowColor=layer%2?pal.b:pal.a;ctx.stroke();}ctx.restore();
+      }
+      function renderCircularEq(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,m=Math.min(w,h),cx=w/2,cy=h/2,n=state.bars.length,r=m*.19;
+        ctx.save();ctx.lineCap='round';for(let i=0;i<n;i++){const a=i/n*Math.PI*2-nowSec*.12,v=state.bars[i],r1=r+v*m*.2;ctx.strokeStyle=i<n/2?pal.aBright:pal.bBright;ctx.lineWidth=Math.max(3,m*.006);ctx.beginPath();ctx.arc(cx,cy,r1,a,a+.035+v*.055);ctx.stroke();}ctx.restore();
+      }
+      function renderWaterfall(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length,rows=28,step=w/n;
+        ctx.save();for(let y=0;y<rows;y++){const depth=y/rows;for(let i=0;i<n;i++){const v=state.bars[(i+Math.floor(nowSec*4+y*1.7))%n],x=i*step,yy=h*.22+depth*h*.55-v*h*.12;ctx.globalAlpha=(1-depth)*(.25+v*.75);ctx.fillStyle=i<n/2?pal.aBright:pal.bBright;ctx.fillRect(x,yy,Math.max(1,step-1),Math.max(2,h*.009+v*h*.025));}}ctx.restore();
+      }
+      function renderBassPulse(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,m=Math.min(w,h),cx=w/2,cy=h/2;
+        ctx.save();for(let i=0;i<12;i++){const r=m*(.07+i*.035)+state.bassLevel*m*(.04+i*.006)+Math.sin(nowSec*2+i*.6)*5;ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle=i%2?pal.aBright:pal.bBright;ctx.globalAlpha=.25+i/18;ctx.lineWidth=2+i*.35;ctx.shadowColor=i%2?pal.a:pal.b;ctx.shadowBlur=12;ctx.stroke();}ctx.restore();
+      }
+      function renderNeonMountain(pal) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length;
+        ctx.save();for(let layer=0;layer<3;layer++){ctx.beginPath();ctx.moveTo(0,h*.82);for(let i=0;i<n;i++){const x=i/(n-1)*w,y=h*(.72-layer*.09)-state.bars[i]*h*(.42-layer*.06);ctx.lineTo(x,y);}ctx.lineTo(w,h*.82);ctx.closePath();ctx.fillStyle=layer%2?pal.b:pal.a;ctx.globalAlpha=.16;ctx.fill();ctx.globalAlpha=.9;ctx.strokeStyle=layer%2?pal.bBright:pal.aBright;ctx.lineWidth=2;ctx.stroke();}ctx.restore();
+      }
+      function renderOscilloscope(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,cy=h/2,n=state.bars.length;
+        ctx.save();ctx.strokeStyle=pal.aBright;ctx.shadowColor=pal.a;ctx.shadowBlur=14;ctx.lineWidth=3;ctx.beginPath();for(let x=0;x<w;x++){const i=Math.floor(x/w*n),v=state.bars[i],y=cy+Math.sin(x*.025+nowSec*5)*h*(.08+v*.25);if(!x)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();ctx.strokeStyle=pal.bBright;ctx.globalAlpha=.5;ctx.beginPath();for(let x=0;x<w;x++){const i=Math.floor(x/w*n),v=state.bars[i],y=cy+Math.sin(x*.04-nowSec*3)*h*(.04+v*.12);if(!x)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();ctx.restore();
+      }
+      function renderHologram(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length,base=h*.72;
+        ctx.save();for(let row=0;row<13;row++){ctx.beginPath();for(let i=0;i<n;i++){const x=w*.08+i/(n-1)*w*.84,y=base-row*h*.035-state.bars[i]*h*.22+Math.sin(i*.14+nowSec+row*.3)*h*.012;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=row%2?pal.aBright:pal.bBright;ctx.globalAlpha=1-row*.055;ctx.lineWidth=1.5;ctx.stroke();}ctx.restore();
+      }
+      function renderLaser(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length,cy=h*.52;
+        ctx.save();ctx.lineCap='round';for(let i=0;i<n;i++){const x=w*.08+i/(n-1)*w*.84,v=state.bars[i],spread=v*h*.3;ctx.strokeStyle=i%2?pal.aBright:pal.bBright;ctx.shadowColor=i%2?pal.a:pal.b;ctx.shadowBlur=15;ctx.lineWidth=Math.max(1.5,2+v*4);ctx.beginPath();ctx.moveTo(x,cy-spread);ctx.lineTo(x,cy+spread);ctx.stroke();}ctx.restore();
+      }
+      function renderPlasma(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length;
+        ctx.save();ctx.lineWidth=3;ctx.shadowBlur=18;for(let layer=0;layer<5;layer++){ctx.beginPath();for(let i=0;i<=n;i++){const v=state.bars[i%n],x=i/n*w,y=h*.5+Math.sin(i*.09+nowSec*2+layer)*h*.09+(v-.3)*h*.25;if(!i)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.strokeStyle=layer%2?pal.aBright:pal.bBright;ctx.shadowColor=layer%2?pal.a:pal.b;ctx.globalAlpha=.72-layer*.1;ctx.stroke();}ctx.restore();
+      }
+      function renderNebula(pal, nowSec) {
+        const w=canvas.width,h=canvas.height,n=state.bars.length;
+        ctx.save();for(let i=0;i<180;i++){const k=i%n,v=state.bars[k],a=i*2.399+nowSec*(.12+v*.35),r=(.06+(i%17)/20)*Math.min(w,h)*(.65+v*.4),x=w/2+Math.cos(a)*r,y=h/2+Math.sin(a)*r*.62;ctx.globalAlpha=.18+v*.75;ctx.fillStyle=i%2?pal.aBright:pal.bBright;ctx.beginPath();ctx.arc(x,y,1.5+v*5,0,Math.PI*2);ctx.fill();}ctx.restore();
+      }
+
       function renderFrame(nowMs) {
         const dt = Math.min(0.05, (nowMs - state.lastMs) / 1000);
         state.lastMs = nowMs;
@@ -1623,6 +1697,16 @@
           case 'dna': renderDualDna(pal, nowSec); break;
           case 'vortex': renderGalaxyVortex(pal, nowSec); break;
           case 'tunnel': renderCosmicTunnel(pal, nowSec); break;
+          case 'wave': renderLiveWave(pal, nowSec); break;
+          case 'circle': renderCircularEq(pal, nowSec); break;
+          case 'waterfall': renderWaterfall(pal, nowSec); break;
+          case 'pulse': renderBassPulse(pal, nowSec); break;
+          case 'mountain': renderNeonMountain(pal); break;
+          case 'scope': renderOscilloscope(pal, nowSec); break;
+          case 'hologram': renderHologram(pal, nowSec); break;
+          case 'laser': renderLaser(pal, nowSec); break;
+          case 'plasma': renderPlasma(pal, nowSec); break;
+          case 'nebula': renderNebula(pal, nowSec); break;
           case 'led':
           default: renderRetroLedMatrix(pal); break;
         }
